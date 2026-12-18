@@ -1,0 +1,3 @@
+app.luma.buddy.zen:drawable/luma = 0x7f010000
+app.luma.buddy.zen:xml/loopback_only = 0x7f020000
+app.luma.buddy.zen:xml/screen_controls = 0x7f020001
